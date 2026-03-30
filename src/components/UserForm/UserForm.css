@@ -1,0 +1,49 @@
+.user-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 25px;
+  padding: 20px;
+  background-color: whitesmoke;
+  border: 1px solid wheat;
+  border-radius: 10px;
+  width: 30%;
+  margin-left: 650px;
+}
+
+.user-form_input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+.user-form_input:focus {
+  border-color: blue;
+  outline: none;
+}
+
+.user-form_error {
+  color: red;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.user-form_button {
+  padding: 15px;
+  background-color: green;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.user-form_button:hover {
+  background-color: green;
+}
+
+.user-form_button:active {
+  background-color: green;
+}

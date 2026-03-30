@@ -1,0 +1,25 @@
+.users-page {
+    padding: 20px;
+  }
+  
+  .users-page_search {
+    margin-bottom: 20px;
+    padding: 8px;
+    width: 30%;
+    border: 1px solid whitesmoke;
+    border-radius: 5px;
+    margin-left: 650px;
+  }
+  
+  .users-page_loading,
+  .users-page_error,
+  .users-page_empty {
+    text-align: center;
+    font-size: 15px;
+    color: gray;
+  }
+  
+  .users-page_list {
+    display: flex;
+    flex-direction: column;
+  }
